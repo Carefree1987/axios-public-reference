@@ -1,37 +1,66 @@
 ﻿# AXIOS Public Reference (Redacted)
 
 [![CI](https://github.com/Carefree1987/axios-public-reference/actions/workflows/ci.yml/badge.svg)](https://github.com/Carefree1987/axios-public-reference/actions/workflows/ci.yml)
+![Status](https://img.shields.io/badge/status-public_reference-blue)
+![Boundary](https://img.shields.io/badge/boundary-redacted-important)
 
-This repository is a public, interview-safe reference of the AXIOS engineering style.
-It is intentionally **redacted** so the production system cannot be reconstructed from this code.
+A public, recruiter-focused reference project that demonstrates architecture, safety engineering, and delivery discipline without exposing proprietary trading IP.
 
-## What this repo contains
+## Executive Summary (60 seconds)
 
-- Architecture contracts (signal -> decision -> risk gate)
-- Minimal toy engine stub for deterministic paper-like walkthroughs
-- Public-safe CI checks (syntax + secret-pattern scan)
+This repository demonstrates how I design and ship risk-first systems:
 
-## What this repo does NOT contain
+- clear architecture contracts (`signal -> decision -> risk gate`)
+- deterministic behavior for reviewability and testing
+- security hygiene in CI (secret-pattern scan + smoke checks)
+- explicit public/private boundary management
 
-- Production strategies or tuned parameters
-- Broker/exchange adapters
-- Live execution paths
-- Private operational playbooks
+This is intentionally not a production trading engine.
 
-## 5-minute walkthrough
+## What This Proves
+
+1. System design maturity
+- Typed contracts and modular boundaries in `src/axios_reference/contracts.py`.
+
+2. Risk-first engineering
+- Hard gating behavior in `src/axios_reference/risk_guard.py`.
+
+3. Delivery quality
+- Automated validation in `scripts/public_smoke.py` and `.github/workflows/ci.yml`.
+
+## 5-Minute Reviewer Walkthrough
 
 ```bash
 python scripts/public_smoke.py
 python examples/paper_walkthrough.py
 ```
 
-## Recruiter code pointers
+Expected output:
+- `public smoke: passed`
+- `signal=...`
+- `decision=...`
+- `risk_allowed=...`
 
-- Contracts: `src/axios_reference/contracts.py`
-- Risk gate: `src/axios_reference/risk_guard.py`
-- Orchestration stub: `src/axios_reference/engine_stub.py`
+## Public Boundary (Intentional Redaction)
 
-## Boundary statement
+Included:
+- architecture patterns
+- typed interfaces
+- toy orchestration flow
+- CI quality controls
 
-This project demonstrates software architecture and safety posture only.
-It is not a deployable trading system.
+Excluded:
+- production strategy logic
+- calibrated alpha/risk parameters
+- exchange/live execution connectors
+- private operational runbooks
+
+## Interview Navigation
+
+- Architecture: `docs/ARCHITECTURE.md`
+- Portfolio profile: `docs/PORTFOLIO_PROFILE.md`
+- Talk track: `docs/INTERVIEW_TALKTRACK.md`
+
+## License
+
+Educational/reference use. No production deployment, no financial advice.
