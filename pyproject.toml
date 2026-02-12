@@ -1,0 +1,5 @@
+﻿[project]
+name = "axios-public-reference"
+version = "0.1.0"
+description = "Redacted public architecture reference"
+requires-python = ">=3.10"
