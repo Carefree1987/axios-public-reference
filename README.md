@@ -4,62 +4,103 @@
 ![Status](https://img.shields.io/badge/status-public_reference-blue)
 ![Boundary](https://img.shields.io/badge/boundary-redacted-important)
 
-A public, recruiter-focused reference project that demonstrates architecture, safety engineering, and delivery discipline without exposing proprietary trading IP.
+[English](#english) | [Deutsch](#deutsch)
 
-## Executive Summary (60 seconds)
+---
 
-This repository demonstrates how I design and ship risk-first systems:
+## English
 
-- clear architecture contracts (`signal -> decision -> risk gate`)
-- deterministic behavior for reviewability and testing
-- security hygiene in CI (secret-pattern scan + smoke checks)
+Public, recruiter-oriented reference repository that demonstrates architecture, risk controls, and delivery discipline without exposing proprietary AXIOS trading IP.
+
+### 60-Second Value
+
+This repository proves:
+- contract-first architecture (`signal -> decision -> risk gate`)
+- deterministic and reviewable system behavior
+- CI-based quality checks (syntax + secret-pattern scan)
 - explicit public/private boundary management
 
-This is intentionally not a production trading engine.
+It is intentionally not a production trading engine.
 
-## What This Proves
-
-1. System design maturity
-- Typed contracts and modular boundaries in `src/axios_reference/contracts.py`.
-
-2. Risk-first engineering
-- Hard gating behavior in `src/axios_reference/risk_guard.py`.
-
-3. Delivery quality
-- Automated validation in `scripts/public_smoke.py` and `.github/workflows/ci.yml`.
-
-## 5-Minute Reviewer Walkthrough
+### 5-Minute Walkthrough
 
 ```bash
 python scripts/public_smoke.py
 python examples/paper_walkthrough.py
 ```
 
-Expected output:
-- `public smoke: passed`
-- `signal=...`
-- `decision=...`
-- `risk_allowed=...`
+Walkthrough visuals:
 
-## Public Boundary (Intentional Redaction)
+![Public smoke check](assets/screenshots/walkthrough-smoke.svg)
+![Risk gate walkthrough](assets/screenshots/walkthrough-risk-gate.svg)
 
-Included:
-- architecture patterns
-- typed interfaces
-- toy orchestration flow
-- CI quality controls
+### What Is Included
 
-Excluded:
-- production strategy logic
-- calibrated alpha/risk parameters
-- exchange/live execution connectors
-- private operational runbooks
+- typed contracts and architecture skeleton
+- toy orchestration and risk-gating flow
+- CI workflow for public safety checks
 
-## Interview Navigation
+### What Is Intentionally Excluded
+
+- production strategies and calibrated parameters
+- exchange/live execution adapters
+- private operations and incident runbooks
+
+### Interview Navigation
 
 - Architecture: `docs/ARCHITECTURE.md`
 - Portfolio profile: `docs/PORTFOLIO_PROFILE.md`
 - Talk track: `docs/INTERVIEW_TALKTRACK.md`
+- Public boundary: `docs/PUBLIC_BOUNDARY.md`
+
+---
+
+## Deutsch
+
+Oeffentliches, recruiter-orientiertes Referenz-Repository, das Architektur, Risk-Controls und Delivery-Disziplin zeigt, ohne proprietaere AXIOS-IP offenzulegen.
+
+### Wert in 60 Sekunden
+
+Dieses Repository zeigt:
+- contract-first Architektur (`signal -> decision -> risk gate`)
+- deterministisches, gut pruefbares Verhalten
+- CI-basierte Qualitaetschecks (Syntax + Secret-Pattern-Scan)
+- klare Trennung von Public- und Private-Bestandteilen
+
+Es ist bewusst kein produktionsfaehiges Trading-System.
+
+### 5-Minuten-Demo
+
+```bash
+python scripts/public_smoke.py
+python examples/paper_walkthrough.py
+```
+
+Demo-Visuals:
+
+![Smoke-Check](assets/screenshots/walkthrough-smoke.svg)
+![Risk-Gate-Demo](assets/screenshots/walkthrough-risk-gate.svg)
+
+### Enthalten
+
+- typisierte Vertrage und Architektur-Skelett
+- Toy-Orchestrierung mit Risk-Gating
+- CI-Workflow fuer Public-Safety-Checks
+
+### Absichtlich nicht enthalten
+
+- Produktionsstrategien und feinjustierte Parameter
+- Exchange-/Live-Execution-Adapter
+- private Operations- und Incident-Runbooks
+
+### Interview-Navigation
+
+- Architektur: `docs/ARCHITECTURE.md`
+- Portfolio-Profil: `docs/PORTFOLIO_PROFILE.md`
+- Talk-Track: `docs/INTERVIEW_TALKTRACK.md`
+- Public-Boundary: `docs/PUBLIC_BOUNDARY.md`
+
+---
 
 ## License
 

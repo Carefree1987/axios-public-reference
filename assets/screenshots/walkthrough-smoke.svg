@@ -1,0 +1,11 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="420" viewBox="0 0 1200 420">
+  <rect width="1200" height="420" fill="#0f172a"/>
+  <rect x="24" y="24" width="1152" height="372" rx="14" fill="#111827" stroke="#334155"/>
+  <text x="48" y="70" fill="#22c55e" font-family="Consolas, monospace" font-size="28">$ python scripts/public_smoke.py</text>
+  <text x="48" y="125" fill="#e5e7eb" font-family="Consolas, monospace" font-size="24">public smoke: passed</text>
+  <text x="48" y="175" fill="#93c5fd" font-family="Consolas, monospace" font-size="22">Checks:</text>
+  <text x="80" y="215" fill="#cbd5e1" font-family="Consolas, monospace" font-size="20">- Syntax validation</text>
+  <text x="80" y="250" fill="#cbd5e1" font-family="Consolas, monospace" font-size="20">- Secret-pattern scan</text>
+  <text x="80" y="285" fill="#cbd5e1" font-family="Consolas, monospace" font-size="20">- Public boundary hygiene</text>
+  <text x="48" y="345" fill="#64748b" font-family="Consolas, monospace" font-size="18">AXIOS Public Reference · Recruiter Walkthrough</text>
+</svg>
