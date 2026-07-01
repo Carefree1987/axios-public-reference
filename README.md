@@ -22,6 +22,18 @@ This repository proves:
 
 It is intentionally not a production trading engine.
 
+### What the Private Engine Enforces (verified 2026-07-01)
+
+The production AXIOS engine behind this reference runs under CI-enforced discipline:
+**95.7% core coverage** behind a ratchet-up-only gate, a second coverage ring with its own
+floor, ~280 test files, a fail-closed constitution ("every safety check blocks on error —
+never lets a trade through"), a hash-chained HMAC-signed track-record ledger, governed-LLM
+signal handling with hard deterministic fallback, and a documented cost-incident postmortem.
+
+➡ **[docs/ENGINEERING_EVIDENCE.md](docs/ENGINEERING_EVIDENCE.md)** — the numbers, the
+constitution, the kill-chain design, and the postmortem story. The discipline is public;
+the alpha is not.
+
 ### 5-Minute Walkthrough
 
 ```bash
